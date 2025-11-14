@@ -1,0 +1,52 @@
+/* ======== COLORES PASTEL TIPO PLAYSTATION 4 ======== */
+
+/* Fondo suavemente degradado estilo PS4 pastel */
+body {
+    background: linear-gradient(180deg, #9bc3ff 0%, #7ea1ff 40%, #b8a8ff 100%);
+    font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+/* Navbar – azul pastel translúcido */
+.glass-nav {
+    background: rgba(140, 170, 255, 0.35);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.35);
+}
+
+.navbar-brand span {
+    color: #ffffff;
+}
+
+/* Chip del modo – pastel con luz PS4 */
+.mode-pill {
+    background: linear-gradient(45deg, #7ea1ff, #b8a8ff);
+    color: #ffffff;
+}
+
+/* Tarjeta principal – vidrio pastel */
+.viewer-card {
+    background: rgba(255, 255, 255, 0.30);
+    border: 1px solid rgba(255, 255, 255, 0.45);
+    backdrop-filter: blur(12px);
+}
+
+/* Título – azul oscuro estilo PS4, pastel suave */
+.viewer-title {
+    color: #2b3e80;
+}
+
+/* Área 3D – azul pastel neutro */
+.viewer-3d {
+    background: #c7d8ff;
+    border: 1px solid rgba(255, 255, 255, 0.45);
+}
+
+/* Footer – vidrio con tonos pastel */
+.glass-footer {
+    background: rgba(150, 170, 255, 0.25);
+    border-top: 1px solid rgba(255, 255, 255, 0.35);
+}
+
+footer strong {
+    color: #2a3f80 !important;
+}
